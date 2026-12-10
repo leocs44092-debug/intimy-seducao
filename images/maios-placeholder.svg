@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <rect width="700" height="900" fill="#cdb59c"/>
+  <path d="M0 160q210 150 420 0t280 0v740H0Z" fill="#e9ddce" opacity=".42"/>
+  <circle cx="520" cy="236" r="130" fill="#edcf9f" opacity=".54"/>
+  <path d="M270 230q-35 65-10 166l-66 308q-18 83 63 104 42 11 93-30 51 41 93 30 81-21 63-104l-66-308q25-101-10-166-55 65-80 65t-80-65Z" fill="#6e7667"/>
+  <path d="M280 390q70 40 140 0M255 510q96 40 190 0" fill="none" stroke="#d7c6ac" stroke-width="9"/>
+  <text x="350" y="790" text-anchor="middle" fill="#302b25" font-family="Georgia,serif" font-size="33">MAIÔS</text>
+  <text x="350" y="838" text-anchor="middle" fill="#59483d" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">TROQUE PELA FOTO DA PEÇA</text>
+</svg>

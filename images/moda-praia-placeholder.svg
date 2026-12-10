@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <rect width="700" height="900" fill="#d9c8b3"/>
+  <circle cx="190" cy="170" r="112" fill="#f2d9ad" opacity=".75"/>
+  <path d="M0 555q170-90 350 0t350 0v345H0Z" fill="#9b8872" opacity=".45"/>
+  <path d="M218 288q-105 60-90 210 66 40 158 12l64-119 64 119q92 28 158-12 15-150-90-210-74 52-132 91-58-39-132-91Z" fill="#bd7860"/>
+  <path d="m218 288-44-78m308 78 44-78M286 510q66 54 132 0l-24 174q-43 50-86 0Z" fill="#bd7860"/>
+  <path d="M350 380v145" stroke="#f2d9c8" stroke-width="8" opacity=".8"/>
+  <text x="350" y="790" text-anchor="middle" fill="#332722" font-family="Georgia,serif" font-size="33">BIQUÍNIS</text>
+  <text x="350" y="838" text-anchor="middle" fill="#59483d" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">TROQUE PELA FOTO DA PEÇA</text>
+</svg>

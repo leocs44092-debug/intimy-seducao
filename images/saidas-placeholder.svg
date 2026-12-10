@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <rect width="700" height="900" fill="#e1d3c0"/>
+  <path d="M510 0q-80 210 70 400t20 500H310q-70-245 5-480t-5-420Z" fill="#b9967b" opacity=".48"/>
+  <path d="M0 655q188-100 350 5t350-15v255H0Z" fill="#897765" opacity=".3"/>
+  <path d="M235 215q112-92 230 0l80 580H155Z" fill="#f5eee4" opacity=".94"/>
+  <path d="M235 215q20 173 116 240 96-67 114-240m-114 240v340M185 410l120 95m210-95L405 505" fill="none" stroke="#b48b6c" stroke-width="8"/>
+  <path d="M260 230q92 52 178 0" fill="none" stroke="#c67b5c" stroke-width="5"/>
+  <text x="350" y="790" text-anchor="middle" fill="#332722" font-family="Georgia,serif" font-size="31">SAÍDAS DE PRAIA</text>
+  <text x="350" y="838" text-anchor="middle" fill="#59483d" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">TROQUE PELA FOTO DA PEÇA</text>
+</svg>

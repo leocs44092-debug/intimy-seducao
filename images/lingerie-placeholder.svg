@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <rect width="700" height="900" fill="#d9c6ae"/>
+  <circle cx="520" cy="190" r="145" fill="#ead9c5" opacity=".6"/>
+  <path d="M80 690Q330 430 660 610v290H80Z" fill="#b18c74" opacity=".55"/>
+  <path d="M210 310q140-145 280 0l38 200q-182 90-356 0Z" fill="#8d6255"/>
+  <path d="M210 310q65 30 140 200 75-170 140-200M210 310l-72 70 58 110m294-180 72 70-58 110" fill="none" stroke="#f4e3d0" stroke-width="10"/>
+  <path d="M196 510q154 55 308 0l-30 170q-125 50-248 0Z" fill="#8d6255"/>
+  <text x="350" y="790" text-anchor="middle" fill="#332722" font-family="Georgia,serif" font-size="33">LINGERIE</text>
+  <text x="350" y="838" text-anchor="middle" fill="#59483d" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">TROQUE PELA FOTO DA PEÇA</text>
+</svg>
