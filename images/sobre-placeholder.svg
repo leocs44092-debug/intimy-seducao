@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900">
+  <defs><linearGradient id="warm" x2="1" y2="1"><stop stop-color="#ead8c2"/><stop offset="1" stop-color="#a88970"/></linearGradient></defs>
+  <rect width="1000" height="900" fill="url(#warm)"/>
+  <circle cx="735" cy="190" r="220" fill="#f6ddb5" opacity=".55"/>
+  <path d="M0 670q240-160 450-5t550-28v263H0Z" fill="#685348" opacity=".28"/>
+  <path d="M180 900c24-265 104-457 266-485 151-27 259 130 315 485Z" fill="#f1e4d3" opacity=".65"/>
+  <path d="M362 415q70-118 190-93 137 29 123 217-10 132-103 206-69 53-148-2-118-82-113-224 2-72 51-104Z" fill="#b3886e" opacity=".7"/>
+  <path d="M360 463q98 67 207 8m-180 126q83 45 164 0" fill="none" stroke="#755846" stroke-width="12" opacity=".45"/>
+  <text x="500" y="820" text-anchor="middle" fill="#332722" font-family="Georgia,serif" font-size="32">TROQUE POR UMA FOTO DA MARCA</text>
+</svg>

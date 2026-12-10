@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#d9c8b3"/>
+  <circle cx="300" cy="200" r="108" fill="#f2d9ad" opacity=".55"/>
+  <path d="M0 540q150-90 300 0t300-10v270H0Z" fill="#a88a70" opacity=".45"/>
+  <path d="M202 277q-78 48-70 157 55 35 132 11l36-83 36 83q77 24 132-11-8-109-70-157-52 37-98 66-46-29-98-66Zm58 169q40 37 80 0l-14 145q-26 31-52 0Z" fill="#b77259"/>
+  <text x="300" y="718" text-anchor="middle" fill="#332722" font-family="Georgia,serif" font-size="25">SUBSTITUA PELA FOTO · 01</text>
+</svg>
