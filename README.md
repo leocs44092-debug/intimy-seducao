@@ -21,15 +21,17 @@ Site estático, responsivo e em português para a marca Intimy Sedução. Feito 
 
 | Arquivo | Uso |
 | --- | --- |
+| `images/logo-intimy.png` | Logo fornecida pela marca, usada no cabeçalho e rodapé |
 | `images/hero-placeholder.svg` | Imagem principal do hero |
 | `images/lingerie-placeholder.svg` | Coleção e produto de lingerie |
-| `images/moda-praia-placeholder.svg` | Coleção e produto de biquínis |
+| `images/moda-praia-placeholder.svg` | Placeholder alternativo de moda praia |
 | `images/maios-placeholder.svg` | Coleção e produto de maiôs |
 | `images/saidas-placeholder.svg` | Coleção e produto de saídas de praia |
 | `images/uso-1-placeholder.svg`, `images/uso-2-placeholder.svg`, `images/uso-3-placeholder.svg` | Seção “Um biquíni, 3 formas de usar” |
 | `images/sobre-placeholder.svg` | Imagem da seção Sobre |
+| `images/instagram-post-1.jpg`, `images/instagram-post-2.jpg`, `images/instagram-post-3.jpg` | Fotos reais de publicações da Intimy, exibidas na galeria com links para os posts originais |
 
-Para manter o carregamento rápido no celular, comprima as fotos, evite arquivos muito grandes e mantenha dimensões próximas ao espaço em que serão exibidas. O catálogo usa carregamento preguiçoso (`loading="lazy"`).
+As imagens da galeria foram obtidas de publicações públicas do perfil `@intimyseducao` e têm links para os posts originais. Confirme que você tem autorização para usá-las no site. Para manter o carregamento rápido no celular, comprima as fotos, evite arquivos muito grandes e mantenha dimensões próximas ao espaço em que serão exibidas. O catálogo usa carregamento preguiçoso (`loading="lazy"`).
 
 ## Visualizar localmente
 

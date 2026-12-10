@@ -4,7 +4,7 @@ const WHATSAPP_NUMBER = "[COLOQUE SEU NÚMERO COM DDD AQUI]";
 // Troque os campos de exemplo pelos produtos reais. Não inclua preços ou tamanhos sem confirmação.
 const products = [
   { category: "lingerie", name: "Nome da peça", description: "Adicione uma descrição breve da peça.", sizes: "Cadastre os tamanhos disponíveis", image: "images/lingerie-placeholder.svg", imageAlt: "Placeholder da foto da peça de lingerie" },
-  { category: "biquinis", name: "Nome da peça", description: "Adicione uma descrição breve da peça.", sizes: "Cadastre os tamanhos disponíveis", image: "images/moda-praia-placeholder.svg", imageAlt: "Placeholder da foto da peça de moda praia" },
+  { category: "biquinis", name: "Nome da peça", description: "Adicione uma descrição breve da peça.", sizes: "Cadastre os tamanhos disponíveis", image: "images/instagram-post-2.jpg", imageAlt: "Top de biquíni laranja com estampa floral publicado pela Intimy Sedução" },
   { category: "maios", name: "Nome da peça", description: "Adicione uma descrição breve da peça.", sizes: "Cadastre os tamanhos disponíveis", image: "images/maios-placeholder.svg", imageAlt: "Placeholder da foto da peça de maiô" },
   { category: "saidas", name: "Nome da peça", description: "Adicione uma descrição breve da peça.", sizes: "Cadastre os tamanhos disponíveis", image: "images/saidas-placeholder.svg", imageAlt: "Placeholder da foto da peça de saída de praia" }
 ];
