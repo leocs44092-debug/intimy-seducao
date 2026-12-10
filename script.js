@@ -77,14 +77,17 @@ function createProductCard(product, index) {
   arrow.textContent = "↗";
   action.append(arrow);
 
-  const instagram = document.createElement("a");
-  instagram.className = "product-post";
-  instagram.href = product.instagram;
-  instagram.target = "_blank";
-  instagram.rel = "noopener noreferrer";
-  instagram.textContent = "Ver publicação no Instagram";
-
-  info.append(name, description, consult, action, instagram);
+  if (product.instagram) {
+    const instagram = document.createElement("a");
+    instagram.className = "product-post";
+    instagram.href = product.instagram;
+    instagram.target = "_blank";
+    instagram.rel = "noopener noreferrer";
+    instagram.textContent = "Ver publicação no Instagram";
+    info.append(name, description, consult, action, instagram);
+  } else {
+    info.append(name, description, consult, action);
+  }
   card.append(imageWrap, info);
   card.dataset.productIndex = String(index);
   return card;
